@@ -31,4 +31,4 @@ DB는 사실 나중엔 이것보다 컬럼이 훨씬 많아졌지만 따로 캡�
 또 세금 계산서 역시 이런 식으로 실제 기업에서 활용하는 것처럼 모든 형식을 갖춰서 제작했다.
 
 아래는 시연 영상이다.
-<iframe width="640" height="360" src="https://youtu.be/AshzDnaTuMg" frameborder="0" gesture="media" allowfullscreen=""></iframe>
+<iframe width="640" height="360" src="https://youtu.be/AshzDnaTuMg" frameborder="1" gesture="media" allowfullscreen=""></iframe>
